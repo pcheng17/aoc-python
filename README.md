@@ -9,7 +9,13 @@ rewrite into a better state.
 
 ## How to run
 
-TODO
+Dependencies are managed with [uv](https://docs.astral.sh/uv/).
+
+```sh
+uv sync
+uv run ./aoc.py --help
+uv run pytest
+```
 
 ## Session cookie
 
